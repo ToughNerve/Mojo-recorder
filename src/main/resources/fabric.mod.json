@@ -5,6 +5,9 @@
   "name": "Mojo Recorder",
   "description": "A lightweight Minecraft screen recorder for Android.",
   "environment": "client",
+  "mixins": [
+  "mojo_recorder.mixins.json"
+],
   "entrypoints": {
     "client": [
       "com.mojorecorder.MojoRecorder"
