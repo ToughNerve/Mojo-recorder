@@ -1,4 +1,4 @@
-package dev.mojorecorder;
+package com.mojorecorder;
 
 public final class RecordingManager {
 
